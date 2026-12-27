@@ -1,11 +1,11 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/coconut-os/.github/main/brand/lockup-dark.svg">
-    <img alt="coconutOS" src="https://raw.githubusercontent.com/coconut-os/.github/main/brand/lockup.svg" height="72">
-  </picture>
+  <a href="https://github.com/coconut-os/coconutOS">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/org-banner-dark.png">
+      <img alt="coconutOS, a Rust microkernel: a hard shell for AI inference." src="assets/org-banner-light.png" width="100%">
+    </picture>
+  </a>
 </p>
-
-<p align="center"><strong>A hard shell for AI inference.</strong></p>
 
 <p align="center">
   <a href="https://github.com/coconut-os/coconutOS">Kernel</a> &middot;
@@ -50,6 +50,10 @@ brew install qemu mtools llvm   # or: apt install qemu-system-x86 mtools ovmf cl
 git clone https://github.com/coconut-os/coconutOS.git
 cd coconutOS && ./scripts/qemu-run.sh
 ```
+
+<p align="center">
+  <a href="https://github.com/coconut-os/coconutOS#quick-start"><img alt="The end of a coconutOS boot in QEMU: 78 of 78 syscall tests pass and eight shards finish and are destroyed." src="assets/boot-session.png" width="760"></a>
+</p>
 
 ### Repositories
 
